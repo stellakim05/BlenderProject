@@ -1,0 +1,137 @@
+{
+  "modelName": "master3_d_object_model",
+  "name": "tiramisucake",
+  "identifier": "master3_d_object_model:72913-835499c6-cf61-453c-8110-4c78faabc521",
+  "sourceIdentifier": "asset_collection_model:72917-835499c6-cf61-453c-8110-4c78faabc521",
+  "animationMask": {
+    "position": false,
+    "rotation": false,
+    "scale": false
+  },
+  "cameraVisibility": "back|front",
+  "depth": 1.4185878038406372,
+  "globalScaleFactor": 1,
+  "height": 1.030630111694336,
+  "hidden": false,
+  "layerIdentifier": "layer0",
+  "outputVisibility": "preview|capture",
+  "physicsEnabled": false,
+  "tags": [],
+  "transform": {
+    "rx": 0,
+    "ry": 0,
+    "rz": 0,
+    "sx": 1,
+    "sy": 1,
+    "sz": 1,
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "width": 1.4148449897766113,
+  "children": [
+    {
+      "modelName": "mesh",
+      "name": "Cube.004",
+      "identifier": "mesh:72892-835499c6-cf61-453c-8110-4c78faabc521",
+      "animationMask": {
+        "position": false,
+        "rotation": false,
+        "scale": false
+      },
+      "cameraVisibility": "back|front",
+      "castShadow": false,
+      "hidden": false,
+      "layerIdentifier": "layer0",
+      "nodeName": "Cube.004",
+      "numberOfFaces": 216,
+      "outputVisibility": "preview|capture",
+      "physicsEnabled": false,
+      "prefabIdentifier": "gltf:72896-835499c6-cf61-453c-8110-4c78faabc521",
+      "receiveShadow": false,
+      "renderPass": "main_scene",
+      "tags": [],
+      "transform": {
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "sx": 1,
+        "sy": 1,
+        "sz": 1,
+        "x": 0,
+        "y": 0.6623494029045105,
+        "z": 0.0015521473251283169
+      },
+      "useEmbeddedBlendshapes": false,
+      "children": [
+        {
+          "modelName": "surfaces",
+          "identifier": "surfaces:72894-835499c6-cf61-453c-8110-4c78faabc521",
+          "children": [
+            {
+              "modelName": "surface",
+              "name": "surface0",
+              "identifier": "surface:72899-835499c6-cf61-453c-8110-4c78faabc521",
+              "isMaterialIdentifierEnabled": true,
+              "materialIdentifier": "dependent_metallic_roughness_p_b_r_material_model:72882-835499c6-cf61-453c-8110-4c78faabc521",
+              "surfaceGroupIdentifier": "72900-835499c6-cf61-453c-8110-4c78faabc521"
+            },
+            {
+              "modelName": "surface",
+              "name": "surface1",
+              "identifier": "surface:72902-835499c6-cf61-453c-8110-4c78faabc521",
+              "isMaterialIdentifierEnabled": true,
+              "materialIdentifier": "dependent_metallic_roughness_p_b_r_material_model:72884-835499c6-cf61-453c-8110-4c78faabc521",
+              "surfaceGroupIdentifier": "72903-835499c6-cf61-453c-8110-4c78faabc521"
+            },
+            {
+              "modelName": "surface",
+              "name": "surface2",
+              "identifier": "surface:72905-835499c6-cf61-453c-8110-4c78faabc521",
+              "isMaterialIdentifierEnabled": true,
+              "materialIdentifier": "dependent_metallic_roughness_p_b_r_material_model:72886-835499c6-cf61-453c-8110-4c78faabc521",
+              "surfaceGroupIdentifier": "72906-835499c6-cf61-453c-8110-4c78faabc521"
+            },
+            {
+              "modelName": "surface",
+              "name": "surface3",
+              "identifier": "surface:72908-835499c6-cf61-453c-8110-4c78faabc521",
+              "isMaterialIdentifierEnabled": true,
+              "materialIdentifier": "dependent_metallic_roughness_p_b_r_material_model:72888-835499c6-cf61-453c-8110-4c78faabc521",
+              "surfaceGroupIdentifier": "72909-835499c6-cf61-453c-8110-4c78faabc521"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelName": "sceneObject",
+      "name": "Cube.005",
+      "identifier": "sceneObject:72911-835499c6-cf61-453c-8110-4c78faabc521",
+      "animationMask": {
+        "position": false,
+        "rotation": false,
+        "scale": false
+      },
+      "cameraVisibility": "back|front",
+      "hidden": false,
+      "layerIdentifier": "layer0",
+      "outputVisibility": "preview|capture",
+      "physicsEnabled": false,
+      "shapeColor": "0xff808080",
+      "shapeType": 0,
+      "tags": [],
+      "transform": {
+        "rx": 0,
+        "ry": 0,
+        "rz": 0,
+        "sx": -0.004798708483576775,
+        "sy": -0.021323315799236298,
+        "sz": -0.021323315799236298,
+        "x": 0.23878277838230133,
+        "y": 1.3011863231658936,
+        "z": -0.7386205196380615
+      }
+    }
+  ]
+}

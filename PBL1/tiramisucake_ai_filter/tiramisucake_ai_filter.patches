@@ -1,0 +1,286 @@
+{
+  "id": "2835499c6cf61453c81104c78faabc521",
+  "revision": "3835499c6cf61453c81104c78faabc521",
+  "version": {
+    "dev": 0,
+    "patch": 0,
+    "prod": 181
+  },
+  "creatorIdentifier": "com.facebook.arstudio.skylight",
+  "creatorPlatform": "macosx",
+  "creatorFileVersion": {
+    "dev": 0,
+    "patch": 0,
+    "prod": 181
+  },
+  "visual_programming": {
+    "connections": [
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:73902-042a23c3-ce3c-4830-8fab-ec13524b22b3",
+        "fromPatch": "template_patch_model:80185-835499c6-cf61-453c-8110-4c78faabc521",
+        "fromPort": "100",
+        "toPatch": "consumer_patch_model:73604-042a23c3-ce3c-4830-8fab-ec13524b22b3",
+        "toPort": "1"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:73904-042a23c3-ce3c-4830-8fab-ec13524b22b3",
+        "fromPatch": "template_patch_model:80185-835499c6-cf61-453c-8110-4c78faabc521",
+        "fromPort": "100",
+        "toPatch": "consumer_patch_model:78131-835499c6-cf61-453c-8110-4c78faabc521",
+        "toPort": "1"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:73920-042a23c3-ce3c-4830-8fab-ec13524b22b3",
+        "fromPatch": "template_patch_model:80185-835499c6-cf61-453c-8110-4c78faabc521",
+        "fromPort": "100",
+        "toPatch": "template_patch_model:73918-042a23c3-ce3c-4830-8fab-ec13524b22b3",
+        "toPort": "1"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:73924-042a23c3-ce3c-4830-8fab-ec13524b22b3",
+        "fromPatch": "template_patch_model:73918-042a23c3-ce3c-4830-8fab-ec13524b22b3",
+        "fromPort": "101",
+        "toPatch": "consumer_patch_model:73916-042a23c3-ce3c-4830-8fab-ec13524b22b3",
+        "toPort": "3"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:76499-835499c6-cf61-453c-8110-4c78faabc521",
+        "fromPatch": "template_patch_model:76493-835499c6-cf61-453c-8110-4c78faabc521",
+        "fromPort": "1001",
+        "toPatch": "template_patch_model:76497-835499c6-cf61-453c-8110-4c78faabc521",
+        "toPort": "101"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:76501-835499c6-cf61-453c-8110-4c78faabc521",
+        "fromPatch": "template_patch_model:76497-835499c6-cf61-453c-8110-4c78faabc521",
+        "fromPort": "1001",
+        "toPatch": "consumer_patch_model:76495-835499c6-cf61-453c-8110-4c78faabc521",
+        "toPort": "101"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:78413-835499c6-cf61-453c-8110-4c78faabc521",
+        "fromPatch": "template_patch_model:78407-835499c6-cf61-453c-8110-4c78faabc521",
+        "fromPort": "100",
+        "toPatch": "template_patch_model:78405-835499c6-cf61-453c-8110-4c78faabc521",
+        "toPort": "2"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:78415-835499c6-cf61-453c-8110-4c78faabc521",
+        "fromPatch": "producer_patch_model:78411-835499c6-cf61-453c-8110-4c78faabc521",
+        "fromPort": "100",
+        "toPatch": "template_patch_model:78405-835499c6-cf61-453c-8110-4c78faabc521",
+        "toPort": "1"
+      },
+      {
+        "modelName": "patch_connection_model",
+        "identifier": "patch_connection_model:80187-835499c6-cf61-453c-8110-4c78faabc521",
+        "fromPatch": "template_patch_model:79913-835499c6-cf61-453c-8110-4c78faabc521",
+        "fromPort": "100",
+        "toPatch": "template_patch_model:80185-835499c6-cf61-453c-8110-4c78faabc521",
+        "toPort": "1"
+      }
+    ],
+    "graphs": [
+      {
+        "modelName": "patch_graph",
+        "identifier": "patch_graph:90-835499c6-cf61-453c-8110-4c78faabc521",
+        "subpatches": [
+          "consumer_patch_model:73604-042a23c3-ce3c-4830-8fab-ec13524b22b3",
+          "consumer_patch_model:73916-042a23c3-ce3c-4830-8fab-ec13524b22b3",
+          "consumer_patch_model:76495-835499c6-cf61-453c-8110-4c78faabc521",
+          "consumer_patch_model:78131-835499c6-cf61-453c-8110-4c78faabc521",
+          "producer_patch_model:78411-835499c6-cf61-453c-8110-4c78faabc521",
+          "template_patch_model:73302-042a23c3-ce3c-4830-8fab-ec13524b22b3",
+          "template_patch_model:73918-042a23c3-ce3c-4830-8fab-ec13524b22b3",
+          "template_patch_model:76493-835499c6-cf61-453c-8110-4c78faabc521",
+          "template_patch_model:76497-835499c6-cf61-453c-8110-4c78faabc521",
+          "template_patch_model:78405-835499c6-cf61-453c-8110-4c78faabc521",
+          "template_patch_model:78407-835499c6-cf61-453c-8110-4c78faabc521",
+          "template_patch_model:79913-835499c6-cf61-453c-8110-4c78faabc521",
+          "template_patch_model:80185-835499c6-cf61-453c-8110-4c78faabc521"
+        ]
+      }
+    ],
+    "patches": [
+      {
+        "modelName": "consumer_patch_model",
+        "name": "audioPlaybackController0",
+        "identifier": "consumer_patch_model:73604-042a23c3-ce3c-4830-8fab-ec13524b22b3",
+        "object": "playback_controller_model:77109-835499c6-cf61-453c-8110-4c78faabc521",
+        "objectProperty": "audio_playback_controller_loop",
+        "position": [
+          572,
+          380
+        ]
+      },
+      {
+        "modelName": "consumer_patch_model",
+        "name": "audioPlaybackController0",
+        "identifier": "consumer_patch_model:73916-042a23c3-ce3c-4830-8fab-ec13524b22b3",
+        "object": "playback_controller_model:77109-835499c6-cf61-453c-8110-4c78faabc521",
+        "objectProperty": "audio_playback_controller_stop",
+        "position": [
+          260,
+          452
+        ]
+      },
+      {
+        "modelName": "consumer_patch_model",
+        "name": "nullObject0",
+        "identifier": "consumer_patch_model:76495-835499c6-cf61-453c-8110-4c78faabc521",
+        "object": "sceneObject:74677-835499c6-cf61-453c-8110-4c78faabc521",
+        "objectProperty": "rotation",
+        "position": [
+          500,
+          68
+        ],
+        "values": [
+          {
+            "port": "101",
+            "value": {
+              "t": "vec3",
+              "v": [
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        ],
+        "variantInfo": "local_transform"
+      },
+      {
+        "modelName": "consumer_patch_model",
+        "name": "audioPlaybackController0",
+        "identifier": "consumer_patch_model:78131-835499c6-cf61-453c-8110-4c78faabc521",
+        "object": "playback_controller_model:77109-835499c6-cf61-453c-8110-4c78faabc521",
+        "objectProperty": "audio_playback_controller_play",
+        "position": [
+          356,
+          260
+        ]
+      },
+      {
+        "modelName": "producer_patch_model",
+        "name": "y2mate (mp3cut.net).m4a",
+        "identifier": "producer_patch_model:78411-835499c6-cf61-453c-8110-4c78faabc521",
+        "object": "sound:76857-835499c6-cf61-453c-8110-4c78faabc521",
+        "position": [
+          -220,
+          -172
+        ]
+      },
+      {
+        "modelName": "template_patch_model",
+        "name": "Multi-Clip Controller",
+        "identifier": "template_patch_model:73302-042a23c3-ce3c-4830-8fab-ec13524b22b3",
+        "position": [
+          -175,
+          50
+        ],
+        "templateId": "builtin.audioOneShotController"
+      },
+      {
+        "modelName": "template_patch_model",
+        "name": "Pulse",
+        "identifier": "template_patch_model:73918-042a23c3-ce3c-4830-8fab-ec13524b22b3",
+        "position": [
+          68,
+          428
+        ],
+        "templateId": "builtin.pulse"
+      },
+      {
+        "modelName": "template_patch_model",
+        "name": "Loop Animation",
+        "identifier": "template_patch_model:76493-835499c6-cf61-453c-8110-4c78faabc521",
+        "position": [
+          -124,
+          68
+        ],
+        "templateId": "builtin.group.loopAnimation",
+        "values": [
+          {
+            "port": "102",
+            "value": {
+              "t": "double",
+              "v": 3
+            }
+          }
+        ]
+      },
+      {
+        "modelName": "template_patch_model",
+        "name": "Transition",
+        "identifier": "template_patch_model:76497-835499c6-cf61-453c-8110-4c78faabc521",
+        "position": [
+          92,
+          68
+        ],
+        "templateId": "builtin.group.transition",
+        "values": [
+          {
+            "port": "103",
+            "value": {
+              "t": "vec3",
+              "v": [
+                0,
+                359,
+                0
+              ]
+            }
+          }
+        ],
+        "variantInfo": "vec3"
+      },
+      {
+        "modelName": "template_patch_model",
+        "name": "Audio Player",
+        "identifier": "template_patch_model:78405-835499c6-cf61-453c-8110-4c78faabc521",
+        "position": [
+          -340,
+          -4
+        ],
+        "templateId": "builtin.audioPlayer"
+      },
+      {
+        "modelName": "template_patch_model",
+        "name": "Multi-Clip Controller",
+        "identifier": "template_patch_model:78407-835499c6-cf61-453c-8110-4c78faabc521",
+        "position": [
+          -652,
+          20
+        ],
+        "templateId": "builtin.audioOneShotController"
+      },
+      {
+        "modelName": "template_patch_model",
+        "name": "Screen Tap",
+        "identifier": "template_patch_model:79913-835499c6-cf61-453c-8110-4c78faabc521",
+        "position": [
+          -52,
+          308
+        ],
+        "templateId": "builtin.tapGesture"
+      },
+      {
+        "modelName": "template_patch_model",
+        "name": "Switch",
+        "identifier": "template_patch_model:80185-835499c6-cf61-453c-8110-4c78faabc521",
+        "position": [
+          116,
+          212
+        ],
+        "templateId": "builtin.toggle"
+      }
+    ]
+  }
+}

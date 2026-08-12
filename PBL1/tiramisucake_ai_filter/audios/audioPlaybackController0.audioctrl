@@ -1,0 +1,8 @@
+{
+  "modelName": "playback_controller_model",
+  "name": "audioPlaybackController0",
+  "identifier": "playback_controller_model:77109-835499c6-cf61-453c-8110-4c78faabc521",
+  "needsContinuousLooping": false,
+  "needsContinuousPlaying": false,
+  "soundIdentifier": "sound:76857-835499c6-cf61-453c-8110-4c78faabc521"
+}
