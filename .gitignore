@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# IDE
+.vscode/
+.vs/
+.idea/
+
+# Generated project files
+*.csproj
+*.sln
